@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eventora - Discover Events</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-3" href="#">
+          <span class="text-warning">Event</span>ora.
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#categories">Categories</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#events">Events</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+
+          <a
+            href="#events"
+            class="btn btn-warning rounded-pill px-4 fw-semibold"
+          >
+            Explore Events
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-dark text-white py-5">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="badge bg-warning text-dark px-3 py-2 mb-3">
+              Discover Amazing Experiences
+            </span>
+
+            <h1 class="display-3 fw-bold">
+              Make Your Moments <span class="text-warning">Unforgettable.</span>
+            </h1>
+
+            <p class="text-white-50 fs-5 my-4">
+              Discover exciting events, connect with people and create memories
+              that last forever.
+            </p>
+
+            <a href="#events" class="btn btn-warning btn-lg rounded-pill px-4">
+              Explore Events <i class="bi bi-arrow-right"></i>
+            </a>
+
+            <a
+              href="#about"
+              class="btn btn-outline-light btn-lg rounded-pill px-4 ms-2"
+            >
+              Learn More
+            </a>
+
+            <div class="row mt-5">
+              <div class="col-4">
+                <h3 class="fw-bold text-warning">500+</h3>
+                <p class="text-white-50">Events</p>
+              </div>
+
+              <div class="col-4">
+                <h3 class="fw-bold text-warning">10K+</h3>
+                <p class="text-white-50">Visitors</p>
+              </div>
+
+              <div class="col-4">
+                <h3 class="fw-bold text-warning">50+</h3>
+                <p class="text-white-50">Organizers</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <img
+              src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=1000"
+              class="img-fluid rounded-4 shadow"
+              alt="Music concert"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-5">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <span class="text-warning fw-bold">EXPLORE BY CATEGORY</span>
+
+          <h2 class="fw-bold mt-2">Popular Categories</h2>
+
+          <p class="text-secondary">Find events that match your interests.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-6 col-md-4 col-lg-3">
+            <div
+              class="card border-0 shadow-sm rounded-4 text-center p-4 h-100"
+            >
+              <i class="bi bi-music-note-beamed fs-1 text-warning"></i>
+              <h5 class="fw-bold mt-3">Music</h5>
+              <p class="text-secondary small mb-0">
+                Live concerts and festivals
+              </p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div
+              class="card border-0 shadow-sm rounded-4 text-center p-4 h-100"
+            >
+              <i class="bi bi-laptop fs-1 text-primary"></i>
+              <h5 class="fw-bold mt-3">Technology</h5>
+              <p class="text-secondary small mb-0">
+                Tech talks and conferences
+              </p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div
+              class="card border-0 shadow-sm rounded-4 text-center p-4 h-100"
+            >
+              <i class="bi bi-camera fs-1 text-danger"></i>
+              <h5 class="fw-bold mt-3">Photography</h5>
+              <p class="text-secondary small mb-0">
+                Creative photography events
+              </p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div
+              class="card border-0 shadow-sm rounded-4 text-center p-4 h-100"
+            >
+              <i class="bi bi-trophy fs-1 text-success"></i>
+              <h5 class="fw-bold mt-3">Sports</h5>
+              <p class="text-secondary small mb-0">Sports and competitions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="py-5 bg-white">
+      <div class="container py-4">
+        <div
+          class="d-flex flex-wrap justify-content-between align-items-center mb-5"
+        >
+          <div>
+            <span class="text-warning fw-bold">DON'T MISS OUT</span>
+            <h2 class="fw-bold mt-2">Upcoming Events</h2>
+            <p class="text-secondary mb-0">
+              Explore our latest events and book your tickets.
+            </p>
+          </div>
+
+          <a
+            href="#events"
+            class="btn btn-outline-dark rounded-pill mt-3 mt-md-0"
+          >
+            View All Events <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <!-- Event 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card border-0 shadow-sm rounded-4 overflow-hidden h-100"
+            >
+              <div class="position-relative">
+                <img
+                  src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=700"
+                  class="card-img-top"
+                  alt="Music festival"
+                />
+
+                <span
+                  class="badge bg-warning text-dark position-absolute top-0 end-0 m-3"
+                >
+                  Music
+                </span>
+              </div>
+
+              <div class="card-body p-4">
+                <p class="text-warning fw-semibold small">
+                  <i class="bi bi-calendar-event"></i> January 18, 2027
+                </p>
+
+                <h5 class="fw-bold">Live Music Festival</h5>
+
+                <p class="text-secondary small">
+                  Experience an unforgettable night filled with music and
+                  entertainment.
+                </p>
+
+                <p class="text-secondary small">
+                  <i class="bi bi-geo-alt"></i> Chennai, Tamil Nadu
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <h5 class="fw-bold mb-0">₹499</h5>
+
+                  <button
+                    class="btn btn-dark rounded-pill px-3"
+                    onclick="openBooking('Live Music Festival', 499)"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card border-0 shadow-sm rounded-4 overflow-hidden h-100"
+            >
+              <div class="position-relative">
+                <img
+                  src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700"
+                  class="card-img-top"
+                  alt="Technology conference"
+                />
+
+                <span
+                  class="badge bg-primary position-absolute top-0 end-0 m-3"
+                >
+                  Technology
+                </span>
+              </div>
+
+              <div class="card-body p-4">
+                <p class="text-warning fw-semibold small">
+                  <i class="bi bi-calendar-event"></i> January 25, 2027
+                </p>
+
+                <h5 class="fw-bold">Tech Innovation Summit</h5>
+
+                <p class="text-secondary small">
+                  Explore the latest technologies and connect with industry
+                  experts.
+                </p>
+
+                <p class="text-secondary small">
+                  <i class="bi bi-geo-alt"></i> Coimbatore, Tamil Nadu
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <h5 class="fw-bold mb-0">₹799</h5>
+
+                  <button
+                    class="btn btn-dark rounded-pill px-3"
+                    onclick="openBooking('Tech Innovation Summit', 799)"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card border-0 shadow-sm rounded-4 overflow-hidden h-100"
+            >
+              <div class="position-relative">
+                <img
+                  src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=700"
+                  class="card-img-top"
+                  alt="Business conference"
+                />
+
+                <span
+                  class="badge bg-success position-absolute top-0 end-0 m-3"
+                >
+                  Business
+                </span>
+              </div>
+
+              <div class="card-body p-4">
+                <p class="text-warning fw-semibold small">
+                  <i class="bi bi-calendar-event"></i> February 05, 2027
+                </p>
+
+                <h5 class="fw-bold">Business Networking Meet</h5>
+
+                <p class="text-secondary small">
+                  Meet professionals and discover new business opportunities.
+                </p>
+
+                <p class="text-secondary small">
+                  <i class="bi bi-geo-alt"></i> Bengaluru, Karnataka
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <h5 class="fw-bold mb-0">₹599</h5>
+
+                  <button
+                    class="btn btn-dark rounded-pill px-3"
+                    onclick="openBooking('Business Networking Meet', 599)"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card border-0 shadow-sm rounded-4 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=700"
+                class="card-img-top"
+                alt="Wedding event"
+              />
+
+              <div class="card-body p-4">
+                <p class="text-warning fw-semibold small">
+                  <i class="bi bi-calendar-event"></i> February 14, 2027
+                </p>
+
+                <h5 class="fw-bold">Wedding Planning Expo</h5>
+
+                <p class="text-secondary small">
+                  Discover beautiful wedding ideas, decorations and planning
+                  services.
+                </p>
+
+                <p class="text-secondary small">
+                  <i class="bi bi-geo-alt"></i> Erode, Tamil Nadu
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <h5 class="fw-bold mb-0">₹399</h5>
+
+                  <button
+                    class="btn btn-dark rounded-pill px-3"
+                    onclick="openBooking('Wedding Planning Expo', 399)"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card border-0 shadow-sm rounded-4 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=700"
+                class="card-img-top"
+                alt="Photography event"
+              />
+
+              <div class="card-body p-4">
+                <p class="text-warning fw-semibold small">
+                  <i class="bi bi-calendar-event"></i> February 20, 2027
+                </p>
+
+                <h5 class="fw-bold">Photography Workshop</h5>
+
+                <p class="text-secondary small">
+                  Learn creative photography techniques from experienced
+                  photographers.
+                </p>
+
+                <p class="text-secondary small">
+                  <i class="bi bi-geo-alt"></i> Chennai, Tamil Nadu
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <h5 class="fw-bold mb-0">₹299</h5>
+
+                  <button
+                    class="btn btn-dark rounded-pill px-3"
+                    onclick="openBooking('Photography Workshop', 299)"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 6 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card border-0 shadow-sm rounded-4 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=700"
+                class="card-img-top"
+                alt="Sports event"
+              />
+
+              <div class="card-body p-4">
+                <p class="text-warning fw-semibold small">
+                  <i class="bi bi-calendar-event"></i> March 01, 2027
+                </p>
+
+                <h5 class="fw-bold">Sports Championship</h5>
+
+                <p class="text-secondary small">
+                  Enjoy an exciting sports competition with amazing
+                  participants.
+                </p>
+
+                <p class="text-secondary small">
+                  <i class="bi bi-geo-alt"></i> Coimbatore, Tamil Nadu
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <h5 class="fw-bold mb-0">₹199</h5>
+
+                  <button
+                    class="btn btn-dark rounded-pill px-3"
+                    onclick="openBooking('Sports Championship', 199)"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content rounded-4 border-0">
+          <div class="modal-header bg-dark text-white">
+            <h5 class="modal-title fw-bold">Book Your Tickets</h5>
+
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <div class="modal-body p-4">
+            <form id="bookingForm">
+              <h5 class="fw-bold text-warning mb-3" id="eventName"></h5>
+
+              <div class="mb-3">
+                <label class="form-label">Full Name</label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Email Address</label>
+
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Number of Tickets</label>
+
+                <select class="form-select" id="ticketQuantity">
+                  <option value="1">1 Ticket</option>
+                  <option value="2">2 Tickets</option>
+                  <option value="3">3 Tickets</option>
+                  <option value="4">4 Tickets</option>
+                  <option value="5">5 Tickets</option>
+                </select>
+              </div>
+
+              <div class="bg-light rounded-3 p-3 mb-3">
+                <div class="d-flex justify-content-between">
+                  <span>Ticket Price</span>
+
+                  <span id="ticketPrice">₹0</span>
+                </div>
+
+                <hr />
+
+                <div class="d-flex justify-content-between fw-bold">
+                  <span>Total Amount</span>
+
+                  <span class="text-warning fs-5" id="totalAmount">₹0</span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-warning w-100 fw-bold py-2">
+                Confirm Booking
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div
+      class="modal fade"
+      id="successModal"
+      tabindex="-1"
+      aria-labelledby="successModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 text-center p-3">
+          <div class="modal-body py-4">
+            <div class="mb-3">
+              <i
+                class="bi bi-check-circle-fill text-success"
+                style="font-size: 4rem"
+              ></i>
+            </div>
+            <h4 class="fw-bold" id="successModalLabel">Success!</h4>
+            <p class="text-secondary mb-3" id="successMessage">
+              Your request has been completed successfully.
+            </p>
+            <div
+              id="bookingSuccessDetails"
+              class="bg-light rounded-3 p-3 mb-3 text-start d-none"
+            >
+              <div class="d-flex justify-content-between mb-2">
+                <span class="text-secondary">Event</span>
+                <strong id="successEventName"></strong>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span class="text-secondary">Total Amount</span>
+                <strong class="text-success" id="successTotalAmount"></strong>
+              </div>
+            </div>
+            <button
+              type="button"
+              class="btn btn-warning rounded-pill px-5 fw-semibold"
+              data-bs-dismiss="modal"
+            >
+              Done
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+      <div class="container py-4">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <img
+              src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1000"
+              class="img-fluid rounded-4 shadow"
+              alt="Event celebration"
+            />
+          </div>
+
+          <div class="col-lg-6">
+            <span class="text-warning fw-bold">ABOUT EVENTORA</span>
+
+            <h2 class="fw-bold display-6 mt-2">
+              We Bring People Together Through Events.
+            </h2>
+
+            <p class="text-secondary my-4">
+              Eventora is an event discovery and booking platform designed to
+              help people find exciting experiences. From music festivals to
+              professional conferences, we make discovering events simple and
+              enjoyable.
+            </p>
+
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="bg-white shadow-sm rounded-3 p-3">
+                  <i class="bi bi-calendar-check fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-2">Easy Booking</h5>
+                  <p class="text-secondary small mb-0">
+                    Book your favourite events easily.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-6">
+                <div class="bg-white shadow-sm rounded-3 p-3">
+                  <i class="bi bi-stars fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-2">Best Events</h5>
+                  <p class="text-secondary small mb-0">
+                    Discover exciting experiences.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5 bg-white">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <span class="text-warning fw-bold">TESTIMONIALS</span>
+
+          <h2 class="fw-bold mt-2">What People Say</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+              <div class="text-warning mb-3">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+
+              <p class="text-secondary">
+                "The booking process was so simple. I found amazing events
+                through Eventora!"
+              </p>
+
+              <h6 class="fw-bold mb-0">Priya S</h6>
+              <small class="text-secondary">Event Visitor</small>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+              <div class="text-warning mb-3">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+
+              <p class="text-secondary">
+                "I discovered a wonderful tech conference. The website is easy
+                to use."
+              </p>
+
+              <h6 class="fw-bold mb-0">Arun K</h6>
+              <small class="text-secondary">Event Visitor</small>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+              <div class="text-warning mb-3">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+
+              <p class="text-secondary">
+                "A great platform to explore different events and enjoy new
+                experiences."
+              </p>
+
+              <h6 class="fw-bold mb-0">Karthik R</h6>
+              <small class="text-secondary">Event Visitor</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-dark text-white">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <span class="text-warning fw-bold">GET IN TOUCH</span>
+
+          <h2 class="fw-bold mt-2">Contact Us</h2>
+
+          <p class="text-white-50">
+            Have questions? We would love to hear from you.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    class="form-control p-3"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6">
+                  <input
+                    type="email"
+                    class="form-control p-3"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+
+                <div class="col-12">
+                  <input
+                    type="text"
+                    class="form-control p-3"
+                    placeholder="Subject"
+                    required
+                  />
+                </div>
+
+                <div class="col-12">
+                  <textarea
+                    class="form-control p-3"
+                    rows="5"
+                    placeholder="Your Message"
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="col-12 text-center">
+                  <button
+                    type="submit"
+                    class="btn btn-warning rounded-pill px-5 py-2 fw-bold"
+                  >
+                    Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-4">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-md-6 text-center text-md-start">
+            <h4 class="fw-bold"><span class="text-warning">Event</span>ora.</h4>
+
+            <p class="text-white-50 small mb-0">Discover. Book. Celebrate.</p>
+          </div>
+
+          <div class="col-md-6 text-center text-md-end">
+            <a href="#" class="text-white fs-5 me-3">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="#" class="text-white fs-5 me-3">
+              <i class="bi bi-facebook"></i>
+            </a>
+
+            <a href="#" class="text-white fs-5">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+          </div>
+        </div>
+
+        <hr class="border-secondary" />
+
+        <p class="text-white-50 text-center small mb-0">
+          © 2027 Eventora. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script>
+      let selectedPrice = 0;
+
+      const bookingModalElement = document.getElementById("bookingModal");
+      const bookingModal = new bootstrap.Modal(bookingModalElement);
+      const successModal = new bootstrap.Modal(
+        document.getElementById("successModal"),
+      );
+
+      function openBooking(name, price) {
+        document.getElementById("eventName").innerText = name;
+        selectedPrice = price;
+        document.getElementById("ticketPrice").innerText = "₹" + price;
+        document.getElementById("ticketQuantity").value = 1;
+        document.getElementById("totalAmount").innerText = "₹" + price;
+        bookingModal.show();
+      }
+
+      document
+        .getElementById("ticketQuantity")
+        .addEventListener("change", function () {
+          let quantity = Number(this.value);
+          let total = selectedPrice * quantity;
+          document.getElementById("totalAmount").innerText = "₹" + total;
+        });
+
+      document
+        .getElementById("bookingForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          let name = document.getElementById("eventName").innerText;
+          let total = document.getElementById("totalAmount").innerText;
+
+          document.getElementById("successModalLabel").innerText =
+            "Booking Confirmed!";
+          document.getElementById("successMessage").innerText =
+            "Your event booking has been confirmed successfully.";
+          document.getElementById("successEventName").innerText = name;
+          document.getElementById("successTotalAmount").innerText = total;
+          document
+            .getElementById("bookingSuccessDetails")
+            .classList.remove("d-none");
+
+          this.reset();
+
+          bookingModalElement.addEventListener(
+            "hidden.bs.modal",
+            function () {
+              successModal.show();
+            },
+            { once: true },
+          );
+
+          bookingModal.hide();
+        });
+
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          document.getElementById("successModalLabel").innerText =
+            "Message Sent!";
+          document.getElementById("successMessage").innerText =
+            "Thank you for contacting us. Your message has been received.";
+          document
+            .getElementById("bookingSuccessDetails")
+            .classList.add("d-none");
+
+          this.reset();
+          successModal.show();
+        });
+    </script>
+  </body>
+</html>
